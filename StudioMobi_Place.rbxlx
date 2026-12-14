@@ -1,0 +1,184 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<Meta name="ExplicitAutoJoints">true</Meta>
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="RBX0001">
+		<Properties>
+			<string name="Name">Workspace</string>
+			<bool name="FilteringEnabled">true</bool>
+		</Properties>
+		<Item class="Camera" referent="RBX0002">
+			<Properties>
+				<string name="Name">Camera</string>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>20</Y>
+					<Z>40</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX0003">
+			<Properties>
+				<string name="Name">Baseplate</string>
+				<bool name="Anchored">true</bool>
+				<bool name="CanCollide">true</bool>
+				<token name="Material">256</token>
+				<Color3uint8 name="Color3uint8">10724259</Color3uint8>
+				<Vector3 name="size">
+					<X>512</X>
+					<Y>20</Y>
+					<Z>512</Z>
+				</Vector3>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>-10</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+			</Properties>
+		</Item>
+		<Item class="SpawnLocation" referent="RBX0004">
+			<Properties>
+				<string name="Name">SpawnLocation</string>
+				<bool name="Anchored">true</bool>
+				<bool name="CanCollide">true</bool>
+				<bool name="Neutral">true</bool>
+				<token name="Material">256</token>
+				<Color3uint8 name="Color3uint8">10724259</Color3uint8>
+				<Vector3 name="size">
+					<X>12</X>
+					<Y>1</Y>
+					<Z>12</Z>
+				</Vector3>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0.5</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="Players" referent="RBX0010">
+		<Properties>
+			<string name="Name">Players</string>
+			<bool name="CharacterAutoLoads">true</bool>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="RBX0011">
+		<Properties>
+			<string name="Name">Lighting</string>
+		</Properties>
+		<Item class="Sky" referent="RBX0012">
+			<Properties>
+				<string name="Name">Sky</string>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="MaterialService" referent="RBX0013">
+		<Properties>
+			<string name="Name">MaterialService</string>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedFirst" referent="RBX0014">
+		<Properties>
+			<string name="Name">ReplicatedFirst</string>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="RBX0015">
+		<Properties>
+			<string name="Name">ReplicatedStorage</string>
+		</Properties>
+	</Item>
+	<Item class="StarterPack" referent="RBX0016">
+		<Properties>
+			<string name="Name">StarterPack</string>
+		</Properties>
+	</Item>
+	<Item class="StarterGui" referent="RBX0017">
+		<Properties>
+			<string name="Name">StarterGui</string>
+			<bool name="ResetOnSpawn">true</bool>
+		</Properties>
+	</Item>
+	<Item class="StarterPlayer" referent="RBX0018">
+		<Properties>
+			<string name="Name">StarterPlayer</string>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="RBX0019">
+			<Properties>
+				<string name="Name">StarterPlayerScripts</string>
+			</Properties>
+		</Item>
+		<Item class="StarterCharacterScripts" referent="RBX0020">
+			<Properties>
+				<string name="Name">StarterCharacterScripts</string>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="Teams" referent="RBX0021">
+		<Properties>
+			<string name="Name">Teams</string>
+		</Properties>
+	</Item>
+	<Item class="ServerStorage" referent="RBX0022">
+		<Properties>
+			<string name="Name">ServerStorage</string>
+		</Properties>
+	</Item>
+	<Item class="ServerScriptService" referent="RBX0023">
+		<Properties>
+			<string name="Name">ServerScriptService</string>
+		</Properties>
+	</Item>
+	<Item class="SoundService" referent="RBX0024">
+		<Properties>
+			<string name="Name">SoundService</string>
+		</Properties>
+	</Item>
+	<Item class="Chat" referent="RBX0025">
+		<Properties>
+			<string name="Name">Chat</string>
+		</Properties>
+	</Item>
+	<Item class="TextChatService" referent="RBX0026">
+		<Properties>
+			<string name="Name">TextChatService</string>
+		</Properties>
+		<Item class="ChatWindowConfiguration" referent="RBX0027">
+			<Properties>
+				<string name="Name">ChatWindowConfiguration</string>
+			</Properties>
+		</Item>
+		<Item class="ChatInputBarConfiguration" referent="RBX0028">
+			<Properties>
+				<string name="Name">ChatInputBarConfiguration</string>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>
